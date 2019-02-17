@@ -2,7 +2,7 @@
 A engenharia trabalha com Processos e Ferramentas, metodologias e instrumentos, com a finalidade de se construir algo seguro/confiável, com qualidade/utilidade
 
 #### A Ideia
-* Observação (causa e efeito)
+* [Observação](https://github.com/phortffolio/VolumeNotification/wiki/A-Ideia-(Observa%C3%A7%C3%A3o)) (causa e efeito)
 * Questão
 * Hipótese
 * Experimento
