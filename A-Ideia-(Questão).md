@@ -7,4 +7,4 @@
 <br></br>
 
 * qual será o diferencial? já que existem aplicativos que prometem solucionar este problema.
-<br>Além do volume, pode ser incluso o ajuste de iluminação</br>
+<br>Além do volume master, poderá contemplar outros volumes, como o alarme, chamada telefônica, entre outros</br>
