@@ -1,3 +1,3 @@
-Realizou-se uma pequena pesquisa de mercado via internet, apesar de possuir uma amostragem insignificante, podendo invalidar a pesquisa, assumiremos que é valida, apenas para sentir a aceitação.
-Conforme a pesquisa, a maior parte das pessoas não têm interesse pelo serviço, isso significa que o projeto tem que ser reconsiderado e analisado se vale a pena perder tempo no desenvolvimento.
-A pesquisa durou 6 dias e foram entrevistadas X pessoas das quais X assumiram que querem o serviço, porém X não manifestaram interesses e preferiam algo mais útil, portanto X% de aceitação, podendo ser um resultado ainda pior se considerasse uma amostragem mais significativa.
+Realizou-se uma pequena pesquisa de mercado via internet, apesar de possuir uma amostragem insignificante, podendo invalidar a pesquisa, assumiremos que é valida, apenas para sentir uma aceitação superficial.
+Conforme a pesquisa, a maior parte das pessoas não têm interesse pelo serviço.
+A pesquisa durou 6 dias e foram entrevistadas 15 pessoas das quais 2 assumiram que querem o serviço, portanto aproximadamente 13% de aceitação.
